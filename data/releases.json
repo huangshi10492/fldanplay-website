@@ -1,6 +1,11 @@
 {
   "releases": [
     {
+      "version": "0.5.3",
+      "publishedAt": "2026-12-24T06:20:31Z",
+      "changelog": "## 新增\r\n- 桌面端支持参数启动，Android端支持作为在线视频链接的打开方式\r\n- 流媒体库网格集数选择器\r\n- 播放器支持双字幕\r\n- 支持更多字幕样式调整\r\n- 文本智能截断\r\n- Android支持Impeller渲染引擎开关\r\n\r\n## 修复\r\n- 部分媒体无法通过继续播放进入\r\n- 部分媒体图片缺失\r\n\r\n## 调整\r\n- 流媒体库季度选择UI优化\r\n- 焦点优化\r\n\r\n**Full Changelog**: https://github.com/huangshi10492/flutter_danmaku_player/compare/v0.5.2...v0.5.3"
+    },
+    {
       "version": "0.5.2",
       "publishedAt": "2026-12-11T14:01:22Z",
       "changelog": "## 新增\r\n- smb版本选择\r\n\r\n## 修复\r\n- 切换集数后视频快照生成失败\r\n\r\n**Full Changelog**: https://github.com/huangshi10492/flutter_danmaku_player/compare/v0.5.1...v0.5.2"
